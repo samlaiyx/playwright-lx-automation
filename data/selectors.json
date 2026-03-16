@@ -1,0 +1,120 @@
+{
+  "createButton": [
+    "button:has-text(\"新增\")",
+    "button:has-text(\"添加\")",
+    "button:has-text(\"创建\")",
+    "button:has-text(\"新建\")",
+    "[class*=\"add-btn\"]",
+    "[class*=\"create-btn\"]",
+    ".ant-btn:has-text(\"新增\")"
+  ],
+  "nameInput": [
+    "input[placeholder*=\"名称\"]",
+    "input[placeholder*=\"商品名\"]",
+    "input[name=\"name\"]",
+    "input[id*=\"name\"]",
+    "input[id*=\"productName\"]"
+  ],
+  "codeInput": [
+    "input[placeholder*=\"编码\"]",
+    "input[placeholder*=\"商品编码\"]",
+    "input[name=\"code\"]",
+    "input[id*=\"code\"]",
+    "input[id*=\"productCode\"]"
+  ],
+  "categorySelect": [
+    "select[name=\"category\"]",
+    "[class*=\"category\"] select",
+    "input[placeholder*=\"分类\"]",
+    "input[placeholder*=\"类别\"]",
+    ".ant-select[id*=\"category\"]"
+  ],
+  "priceInput": [
+    "input[placeholder*=\"价格\"]",
+    "input[name=\"price\"]",
+    "input[id*=\"price\"]",
+    "input[type=\"number\"][placeholder*=\"价格\"]"
+  ],
+  "stockInput": [
+    "input[placeholder*=\"库存\"]",
+    "input[placeholder*=\"数量\"]",
+    "input[name=\"stock\"]",
+    "input[id*=\"stock\"]"
+  ],
+  "descriptionInput": [
+    "textarea[placeholder*=\"描述\"]",
+    "textarea[placeholder*=\"说明\"]",
+    "textarea[name=\"description\"]",
+    "textarea[id*=\"description\"]"
+  ],
+  "statusSelect": [
+    "select[name=\"status\"]",
+    "[class*=\"status\"] select",
+    "input[placeholder*=\"状态\"]",
+    ".ant-select[id*=\"status\"]"
+  ],
+  "submitButton": [
+    "button:has-text(\"确定\")",
+    "button:has-text(\"提交\")",
+    "button:has-text(\"保存\")",
+    "button:has-text(\"确认\")",
+    "button[type=\"submit\"]",
+    ".ant-btn-primary:has-text(\"确定\")",
+    ".ant-modal-footer .ant-btn-primary"
+  ],
+  "cancelButton": [
+    "button:has-text(\"取消\")",
+    ".ant-btn:not(.ant-btn-primary):has-text(\"取消\")",
+    ".ant-modal-footer .ant-btn:not(.ant-btn-primary)"
+  ],
+  "searchInput": [
+    "input[placeholder*=\"搜索\"]",
+    "input[placeholder*=\"查询\"]",
+    "input[placeholder*=\"关键字\"]",
+    "input[type=\"search\"]",
+    ".search-input"
+  ],
+  "searchButton": [
+    "button:has-text(\"搜索\")",
+    "button:has-text(\"查询\")",
+    "[class*=\"search-btn\"]",
+    ".ant-btn:has-text(\"搜索\")"
+  ],
+  "editButton": [
+    "button:has-text(\"编辑\")",
+    "button:has-text(\"修改\")",
+    "[class*=\"edit-btn\"]",
+    "[title=\"编辑\"]",
+    "a:has-text(\"编辑\")"
+  ],
+  "deleteButton": [
+    "button:has-text(\"删除\")",
+    "[class*=\"delete-btn\"]",
+    "[title=\"删除\"]",
+    "a:has-text(\"删除\")"
+  ],
+  "confirmButton": [
+    ".ant-modal button:has-text(\"确定\")",
+    ".ant-popconfirm button:has-text(\"确定\")",
+    ".el-message-box button:has-text(\"确定\")",
+    ".ant-modal-confirm-btns .ant-btn-primary"
+  ],
+  "successMessage": [
+    ".ant-message-success",
+    ".el-message--success",
+    "[class*=\"success-message\"]",
+    "[class*=\"message\"][class*=\"success\"]"
+  ],
+  "errorMessage": [
+    ".ant-message-error",
+    ".el-message--error",
+    "[class*=\"error-message\"]",
+    "[class*=\"message\"][class*=\"error\"]"
+  ],
+  "tableRow": [
+    "table tbody tr",
+    ".ant-table-tbody tr",
+    ".el-table__body tr",
+    "[class*=\"table\"] tbody tr"
+  ]
+}

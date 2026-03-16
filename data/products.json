@@ -1,0 +1,78 @@
+{
+  "validProducts": [
+    {
+      "name": "测试商品A",
+      "code": "TEST-A-001",
+      "category": "电子产品",
+      "price": 99.99,
+      "stock": 100,
+      "description": "这是一个测试商品A",
+      "status": "active"
+    },
+    {
+      "name": "测试商品B",
+      "code": "TEST-B-002",
+      "category": "日用品",
+      "price": 29.99,
+      "stock": 50,
+      "description": "这是一个测试商品B",
+      "status": "active"
+    },
+    {
+      "name": "测试商品C",
+      "code": "TEST-C-003",
+      "category": "食品",
+      "price": 15.50,
+      "stock": 200,
+      "description": "这是一个测试商品C",
+      "status": "active"
+    }
+  ],
+  "invalidProducts": [
+    {
+      "name": "",
+      "code": "INVALID-001",
+      "description": "名称为空的无效商品"
+    },
+    {
+      "name": "无效商品-负价格",
+      "price": -10,
+      "description": "价格为负数的无效商品"
+    },
+    {
+      "name": "无效商品-负库存",
+      "stock": -5,
+      "description": "库存为负数的无效商品"
+    }
+  ],
+  "edgeCases": [
+    {
+      "name": "边界测试-零价格",
+      "code": "EDGE-001",
+      "price": 0,
+      "stock": 100,
+      "description": "价格为0的边界测试"
+    },
+    {
+      "name": "边界测试-零库存",
+      "code": "EDGE-002",
+      "price": 99.99,
+      "stock": 0,
+      "description": "库存为0的边界测试"
+    },
+    {
+      "name": "超长名称商品测试超长名称商品测试超长名称商品测试超长名称商品测试超长名称商品测试",
+      "code": "EDGE-003",
+      "price": 50,
+      "stock": 10,
+      "description": "测试超长名称的边界情况"
+    },
+    {
+      "name": "特殊字符商品!@#$%^&*()",
+      "code": "EDGE-004",
+      "price": 25.99,
+      "stock": 30,
+      "description": "测试特殊字符的边界情况"
+    }
+  ]
+}
