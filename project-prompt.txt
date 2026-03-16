@@ -1,0 +1,12 @@
+
+claude --allow-dangerously-skip-permissions
+
+prompt:
+
+需要做自动化的测试,需要使用playwright来做,这个工具我不熟悉，帮我完成一个自动登录的案例，且打开商品商品页
+
+登录页: http://yuhu-platform-dev.shushangyun.com:12880/user/login   账密:  18800000001/888888
+
+商品页: http://yuhu-platform-dev.shushangyun.com:12880/commodityAbility/commodity/products  
+
+流程：登录->单开商品页->返回对应商品页码跟总数给我  要完整的使用playwright来操作给我，且把这个生成一份测试用例给我，方便我运行即可操作，且给我一份操作文档
